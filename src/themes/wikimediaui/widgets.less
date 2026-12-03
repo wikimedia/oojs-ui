@@ -1070,7 +1070,7 @@
 
 	// stylelint-disable-next-line selector-not-notation
 	&:not( &-inline ) {
-		border: @border-base;
+		border: @border-progressive;
 		border-radius: @border-radius-pill;
 		box-shadow: @box-shadow-drop-medium;
 	}
@@ -1104,6 +1104,8 @@
 	}
 
 	&.oo-ui-widget-disabled {
+		border: @border-base;
+
 		.oo-ui-progressBarWidget-bar {
 			background-color: @background-color-disabled;
 		}
