@@ -5,21 +5,31 @@
 			"Fierodelveneto",
 			"Fitoschido",
 			"GatoSelvadego",
-			"Gloria sah"
+			"Gloria sah",
+			"Vajotwo"
 		]
 	},
+	"ooui-copytextlayout-copy": "Copia",
 	"ooui-outline-control-move-down": "Sposta in baso",
 	"ooui-outline-control-move-up": "Sposta in sima",
+	"ooui-outline-control-remove": "Cava ełemento",
 	"ooui-toolbar-more": "Altro",
 	"ooui-toolgroup-expand": "Piassè",
 	"ooui-toolgroup-collapse": "Manco",
+	"ooui-item-remove": "Cava",
 	"ooui-dialog-message-accept": "Va ben",
 	"ooui-dialog-message-reject": "Descançełare",
 	"ooui-dialog-process-error": "Xe 'ndà storto calcossa",
+	"ooui-dialog-process-back": "Indrìo",
 	"ooui-dialog-process-dismiss": "Scondi",
 	"ooui-dialog-process-retry": "Proa da novo",
 	"ooui-dialog-process-continue": "Và vanti",
+	"ooui-combobox-button-label": "Mostra o scondi łe opsion",
 	"ooui-selectfile-button-select": "Siegli un file",
+	"ooui-selectfile-button-select-multiple": "Sieli i file",
+	"ooui-selectfile-placeholder": "Nisun file sełesionà",
 	"ooui-selectfile-dragdrop-placeholder": "Mola zo el file chì rento",
+	"ooui-selectfile-dragdrop-placeholder-multiple": "Mola i file cua",
+	"ooui-popup-widget-close-button-aria-label": "Sara",
 	"ooui-field-help": "Juto"
 }
