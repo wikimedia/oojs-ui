@@ -3,6 +3,7 @@
 		"authors": [
 			"Ahmed-Najib-Biabani-Ibrahimkhel",
 			"O.sediqi93",
+			"باران",
 			"شاه زمان پټان"
 		]
 	},
@@ -14,19 +15,19 @@
 	"ooui-toolgroup-expand": "نور",
 	"ooui-toolgroup-collapse": "لږ تر لږه",
 	"ooui-item-remove": "لرې کول",
-	"ooui-dialog-message-accept": "ښا",
-	"ooui-dialog-message-reject": "نه کارول",
+	"ooui-dialog-message-accept": "ښه",
+	"ooui-dialog-message-reject": "ناگارل",
 	"ooui-dialog-process-error": "یوه ستونزه پېښه شوه.",
-	"ooui-dialog-process-back": "پېرته تګ",
+	"ooui-dialog-process-back": "پرشاکېدل",
 	"ooui-dialog-process-dismiss": "تړل",
 	"ooui-dialog-process-retry": "بيا هڅه",
-	"ooui-dialog-process-continue": "مخکې لاړ شئ",
-	"ooui-combobox-button-label": "د غوراویو ښودل او پټول",
-	"ooui-selectfile-button-select": "يو فایل یا دوتنه وټاکئ",
-	"ooui-selectfile-button-select-multiple": "د د فایل یا دوتنې ټاکل",
-	"ooui-selectfile-placeholder": "کوم فایل یا دوتنه نه ده ټاکل شوې",
-	"ooui-selectfile-dragdrop-placeholder": "فایل یادوتنه مو دلته واچوئ",
-	"ooui-selectfile-dragdrop-placeholder-multiple": "فایلونه یادوتنې مو دلته واچوئ",
+	"ooui-dialog-process-continue": "دوام ورکول",
+	"ooui-combobox-button-label": "خوښنې بدلول",
+	"ooui-selectfile-button-select": "دوتنه ټاکل",
+	"ooui-selectfile-button-select-multiple": "دوتنې ټاکل",
+	"ooui-selectfile-placeholder": "هېڅ دوتنه ټاکل شوې نه ده",
+	"ooui-selectfile-dragdrop-placeholder": "دوتنه دلته خوشې کړئ",
+	"ooui-selectfile-dragdrop-placeholder-multiple": "دوتنې مو دلته خوشې کړئ",
 	"ooui-popup-widget-close-button-aria-label": "تړل",
-	"ooui-field-help": "لارښونه"
+	"ooui-field-help": "لارښود"
 }
