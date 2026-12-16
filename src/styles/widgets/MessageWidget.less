@@ -4,6 +4,12 @@
 	position: relative;
 	box-sizing: border-box;
 
+	// The icon has `position: absolute` but no `left`. Make it a block box, so that
+	// it stays at the start edge when a parent centers the text (T448784).
+	&.oo-ui-iconElement > .oo-ui-iconElement-icon {
+		display: block;
+	}
+
 	> .oo-ui-labelElement-label {
 		display: block;
 
